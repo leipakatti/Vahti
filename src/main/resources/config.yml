@@ -1,0 +1,23 @@
+server-name: "MinunPalvelin"
+# Kirjoita tarkat pelaajanimet. Pidä online-mode=true, muuten nimet voi väärentää.
+owners: ["OmaNimesi"]
+admins: []
+warnings-before-ban: 3
+ban-days: 30
+xray:
+  window-minutes: 10
+  diamond-veins: 6
+  debris-veins: 8
+# Vain ilmoitus henkilökunnalle
+notify-commands: [op, deop, gamemode, give, ban, pardon, stop]
+# Ilmoitus + varoitus
+warn-commands: [xray, fly, killaura]
+disguise-skins: [Notch, jeb_, Dinnerbone]
+checks:
+  # false = vain ilmoitus, true = myös varoitus (3 varoitusta = ban)
+  give-warnings: false
+  max-speed: 12.0
+  max-reach: 4.0
+  max-cps: 16
+  max-breaks-per-second: 20
+  max-places-per-second: 15
